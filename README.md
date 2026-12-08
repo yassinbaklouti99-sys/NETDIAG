@@ -30,7 +30,7 @@ It provides a simple interactive menu to perform essential network checks, displ
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NETDIAG.git
+git clone https://github.com/yassinbaklouti99-sys/NETDIAG.git
 ```
 
 Navigate into the project directory:
